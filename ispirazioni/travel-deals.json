@@ -55,7 +55,7 @@
     "itinerario": "marrakech",
     "tag": "San Valentino",
     "visibleUntil": "2027-01-28",
-    "priority": 7
+    "priority": 8
   },
   {
     "codice": "istanbul-san-valentino",
@@ -107,7 +107,7 @@
     "visitato": false,
     "tag": "San Valentino",
     "visibleUntil": "2027-01-27",
-    "priority": 6
+    "priority": 7
   },
   {
     "codice": "tromso-inverno",
@@ -169,7 +169,7 @@
     "visitato": false,
     "tag": "Aurora boreale",
     "visibleUntil": "2027-01-03",
-    "priority": 5
+    "priority": 6
   },
   {
     "codice": "londra-gennaio",
@@ -236,7 +236,7 @@
     "visitato": true,
     "tag": "Gennaio",
     "visibleUntil": "2026-12-27",
-    "priority": 4,
+    "priority": 5,
     "itinerario": "unusual-london"
   },
   {
@@ -289,7 +289,7 @@
     "visitato": false,
     "tag": "Capodanno",
     "visibleUntil": "2026-12-08",
-    "priority": 3
+    "priority": 4
   },
   {
     "codice": "parigi",
@@ -335,7 +335,7 @@
     "visitato": true,
     "tag": "Natale",
     "visibleUntil": "2026-12-24",
-    "priority": 2
+    "priority": 3
   },
   {
     "codice": "new-york",
@@ -403,6 +403,52 @@
     "itinerario": "new-york-christmas",
     "tag": "Natale",
     "visibleUntil": "2026-11-24",
+    "priority": 2
+  },
+  {
+    "codice": "bratislava",
+    "destinazione": "Bratislava",
+    "paese": "slovacchia",
+    "partenza": "Roma",
+    "budget": {
+      "valuta": "EUR",
+      "volo": {
+        "prezzo": 46,
+        "nota": ""
+      },
+      "alloggio": {
+        "prezzo": 114,
+        "notti": 2,
+        "nota": "hotel o appartamento per 2 persone"
+      },
+      "totale": 103,
+      "nota": "Stima per persona calcolata su una prenotazione di 2 persone, esclusi pasti, trasporti e attività"
+    },
+    "tools": {
+      "voli": [
+        {
+          "nome": "Google Voli",
+          "url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpKEgoyMDI3LTAxLTIyIiAKA0NJQRIKMjAyNy0wMS0yMhoDQlRTKgJGUjIENDIyNmoMCAISCC9tLzA2YzYycgwIAxIIL20vMDE1ZzcaShIKMjAyNy0wMS0yNCIgCgNCVFMSCjIwMjctMDEtMjQaA0NJQSoCRlIyBDQyMjVqDAgDEggvbS8wMTVnN3IMCAISCC9tLzA2YzYyQAFIAXABggELCP___________wGYAQE&tfu=CmxDalJJUm5veWJUbDRWRTVxWVdOQlUybHBZM2RDUnkwdExTMHRMUzB0ZDJaaVpYSXlNMEZCUVVGQlIzTlhXRGRCUlZKaFUyOUJFZ1pHVWpReU1qVWFDZ2oySXhBQ0dnTkZWVkk0SEhEMEpnPT0SAggAIgMKATA&hl=it&gl=IT",
+          "descrizione": "Il miglior prezzo per volare a destinazione"
+        }
+      ],
+      "alloggi": [
+        {
+          "nome": "Booking",
+          "url": "https://www.booking.com/searchresults.it.html?label=mkt123sc-3e0ea906-4947-43cf-a578-fc2ec9c88188&aid=304142&ss=Bratislava%2C+Bratislavsk%C3%BD+kraj%2C+Slovacchia&ssne=Centro+di+Parigi&ssne_untouched=Centro+di+Parigi&lang=it&dest_id=-840999&dest_type=city&ac_position=0&ac_click_type=b&ac_langcode=it&ac_suggestion_list_length=6&search_selected=true&search_pageview_id=24e673b60393a49e25df5a613775b8a9&checkin=2027-01-22&checkout=2027-01-24&group_adults=2&no_rooms=1&group_children=0&sb_query_epoch=1796628259541&sb_dates_epoch=1796628265301&efdco=1&nflt=oos%3D1%3Breview_score%3D80%3Broomfacility%3D38%3Bdistance%3D1000&order=price",
+          "descrizione": "I migliori alloggi"
+        }
+      ],
+      "auto": [],
+      "altro": []
+    },
+    "periodo": "22-24 gennaio",
+    "durata": "3 giorni - 2 notti",
+    "descrizione": "Un weekend d’inverno a Bratislava, tra i vicoli acciottolati della Città Vecchia, le facciate colorate e il castello che domina il Danubio. Passeggia lungo il fiume, cerca il curioso Čumil che sbuca da un tombino e riscaldati in un caffè del centro. Tre giorni per scoprire a piedi e con calma la capitale slovacca.",
+    "motivazione": "Dopo le feste, un weekend a Bratislava è un bel modo per spezzare la routine e regalarti il primo viaggio dell’anno. A gennaio le giornate corte invitano a rallentare, a prendersi il tempo per una cena con specialità slovacche e a godersi la città quando si accendono le luci. E con un po’ di fortuna potresti svegliarti con i tetti imbiancati e vivere Bratislava sotto la neve.",
+    "visitato": false,
+    "tag": "Fuga di gennaio",
+    "visibleUntil": "2027-01-08",
     "priority": 1
   }
 ]
