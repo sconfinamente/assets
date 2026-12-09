@@ -247,15 +247,15 @@
     "budget": {
       "valuta": "EUR",
       "volo": {
-        "prezzo": 1215,
+        "prezzo": 1291,
         "nota": "1 bagaglio a mano incluso"
       },
       "alloggio": {
-        "prezzo": 844,
+        "prezzo": 709,
         "notti": 9,
         "nota": "appartamento con cucina per 2 persone"
       },
-      "totale": 1637,
+      "totale": 1646,
       "nota": "stima per persona calcolata su una prenotazione di 2 persone, esclusi pasti, trasporti e attività"
     },
     "tools": {
@@ -288,7 +288,7 @@
     "motivazione": "Antigua è una delle destinazioni più sorprendenti per chi sogna i Caraibi senza spendere una fortuna. Evitando i resort all inclusive e scegliendo un appartamento con cucina, è possibile ridurre molto il costo del soggiorno, fare la spesa nei supermercati locali e vivere l'isola in modo più autentico. Il budget è calcolato su una prenotazione per 2 persone, che permette di dividere il costo dell'alloggio e rendere questa destinazione molto più accessibile di quanto si pensi. Il periodo di Capodanno è alta stagione, ma prenotando con anticipo si trovano ancora voli e appartamenti a prezzi interessanti.",
     "visitato": false,
     "tag": "Capodanno",
-    "visibleUntil": "2026-12-08",
+    "visibleUntil": "2026-12-13",
     "priority": 4
   },
   {
